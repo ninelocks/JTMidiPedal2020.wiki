@@ -5,3 +5,7 @@ Welcome to the JTMidiPedal2020 wiki!
 
 and its companion project soon to be published a windows control panel for it
 ![](https://user-images.githubusercontent.com/1614480/72361461-74053680-36e9-11ea-952c-ed9d1f8d455a.png)
+
+and the prototype
+ 
+![crop1](https://user-images.githubusercontent.com/1614480/72377166-27c8ef00-3707-11ea-904a-df4ff1772f80.jpg)
