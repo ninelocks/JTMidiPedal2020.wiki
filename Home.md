@@ -9,6 +9,6 @@ and its companion project soon to be published a windows control panel for it
 and the prototype
  
 ![crop1](https://user-images.githubusercontent.com/1614480/72377166-27c8ef00-3707-11ea-904a-df4ff1772f80.jpg)
-The board is point to point wiring where needed using wire-wrapping wire
+The board is point to point wiring where needed using (soldered) wire-wrapping wire 
 ![crop2](https://user-images.githubusercontent.com/1614480/72377284-47601780-3707-11ea-9c01-72aba0a414d9.jpg)
 
